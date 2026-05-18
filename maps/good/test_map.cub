@@ -1,0 +1,16 @@
+NO ./textures/rokitas.xpm
+SO ./textures/cerca.xpm
+WE ./textures/cerca.xpm
+EA ./textures/rokitas.xpm
+
+F 19, 95, 0
+C 17, 96, 196
+
+111111111111
+1         11
+1          1
+111111111111
+10S000000001
+111111111111
+11         1
+111111111111
