@@ -13,7 +13,7 @@
 NAME = cub3d
 
 SRC =		main.c 							\
-			get_next_line/gnl.c				\
+			get_next_line/get_next_line.c	\
 			parse/parse_assets.c			\
 			parse/parse_assets_utils.c		\
 			parse/parse_map.c				\
@@ -38,7 +38,7 @@ OBJ = $(SRC:.c=.o)
 CC = cc
 
 %.o: %.c
-	@$(CC) -Wall -Wextra -Werror -I/usr/include -Imlx_linux -g3 -O3 -c $< -o $@
+	@$(CC) -Wall -Wextra -Werror -I/usr/include -Imlx_linux -Iget_next_line -g3 -O3 -c $< -o $@
 
 all: $(NAME)
 
